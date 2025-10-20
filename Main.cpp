@@ -25,7 +25,7 @@ int main(int argc, char* argv[]) {
     // Initialization
 
     SetConfigFlags(FLAG_MSAA_4X_HINT | FLAG_VSYNC_HINT | FLAG_WINDOW_RESIZABLE);
-    InitWindow(screenWidth, screenHeight, "cw3");
+    InitWindow(screenWidth, screenHeight, "cellular automata");
     SetTargetFPS(12);
     rlImGuiSetup(true);
 

@@ -2,6 +2,8 @@
 
 Simple cellular automata with gui that lets you input dimensions for the simulation.
 
+![Visualization](Gifs/img1.gif)
+
 
 # RaylibIMGUITemplate
 
